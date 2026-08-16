@@ -1,0 +1,11 @@
+body {
+    font-family: monospace;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+footer {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+}
