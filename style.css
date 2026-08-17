@@ -1,8 +1,22 @@
+.page-header {
+    text-align: right;
+}
+
+.page-header a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.page-header a:hover {
+    text-decoration: underline;
+}
+
 body {
     font-family: monospace;
     max-width: 700px;
     margin: 0 auto;
     padding: 2rem 1rem;
+    background-color: #000color: #fff
 }
 footer {
     position: fixed;
@@ -10,7 +24,7 @@ footer {
     right: 1rem;
 }
 article {
-    border-left: 2px solid #444;
+    border-left: 2px solid #fff;
     padding-left: 1rem;
     margin-bottom: 3rem;
 }
