@@ -16,7 +16,8 @@ body {
     max-width: 700px;
     margin: 0 auto;
     padding: 2rem 1rem;
-    background-color: #000color: #fff
+    background-color: #000;
+    color: #fff;
 }
 footer {
     position: fixed;
@@ -29,7 +30,7 @@ article {
     margin-bottom: 3rem;
 }
 nav a {
-    color: #444;
+    color: #ccc;
     text-decoration: none;
     margin-bottom: 1rem;
     display: block;
