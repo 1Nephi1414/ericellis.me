@@ -42,3 +42,14 @@ nav a:hover {
 p {
     margin-bottom: 2rem;
 }
+
+article a,
+footer a {
+    color: #8ab4d0;
+    text-decoration: none;
+}
+article a:hover,
+footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
